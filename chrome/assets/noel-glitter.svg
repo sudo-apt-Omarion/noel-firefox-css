@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="80" viewBox="0 0 1200 80">
+
+  <defs>
+    <linearGradient id="lacquer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#26040c"/>
+      <stop offset=".48" stop-color="#190209"/>
+      <stop offset="1" stop-color="#100107"/>
+    </linearGradient>
+
+    <radialGradient id="rubyGlow">
+      <stop offset="0" stop-color="#a51c39" stop-opacity=".30"/>
+      <stop offset=".55" stop-color="#701329" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#26040c" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="sheen" x1="0" y1="0" x2=".15" y2="1">
+      <stop offset="0" stop-color="#fff0e8" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#f5b9b4" stop-opacity=".07"/>
+      <stop offset=".49" stop-color="#fff4ec" stop-opacity=".23"/>
+      <stop offset=".60" stop-color="#e99aa2" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#fff0e8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="reflection" x1="0" y1="0" x2="1" y2=".15">
+      <stop offset="0" stop-color="#fff0e8" stop-opacity="0"/>
+      <stop offset=".18" stop-color="#ffd9ce" stop-opacity=".15"/>
+      <stop offset=".50" stop-color="#fff7ef" stop-opacity=".48"/>
+      <stop offset=".78" stop-color="#f1aeb0" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#fff0e8" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="softBlur" x="-20%" y="-150%" width="140%" height="400%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+
+    <filter id="glow" x="-300%" y="-300%" width="700%" height="700%">
+      <feGaussianBlur stdDeviation="1.5"/>
+    </filter>
+
+    <g id="glint">
+      <path d="M0,-3.5 C.5,-1 .9,-.5 3.5,0
+               C.9,.5 .5,1 0,3.5
+               C-.5,1 -.9,.5 -3.5,0
+               C-.9,-.5 -.5,-1 0,-3.5Z"
+            fill="#ffe9dc"/>
+      <circle r=".8" fill="#fffdf8"/>
+    </g>
+  </defs>
+
+  <!-- Black-cherry lacquer foundation -->
+  <rect width="1200" height="80" fill="url(#lacquer)"/>
+
+  <!-- Restrained ruby depth across the surface -->
+  <ellipse cx="220" cy="35" rx="300" ry="75" fill="url(#rubyGlow)"/>
+  <ellipse cx="650" cy="25" rx="340" ry="80" fill="url(#rubyGlow)"/>
+  <ellipse cx="1060" cy="45" rx="300" ry="80" fill="url(#rubyGlow)"/>
+
+  <!-- Broad curved lacquer reflection -->
+  <path d="M-50,2
+           C180,-22 330,12 520,7
+           C740,1 900,-15 1250,16
+           L1250,48
+           C990,20 810,31 600,34
+           C360,38 170,19 -50,42Z"
+        fill="url(#sheen)" filter="url(#softBlur)"/>
+
+  <!-- Fine curved reflective highlight -->
+  <path d="M-30,12
+           C180,-1 340,24 540,18
+           C760,12 940,1 1230,26"
+        fill="none"
+        stroke="url(#reflection)"
+        stroke-width="3"
+        stroke-linecap="round"
+        filter="url(#softBlur)"/>
+
+  <path d="M-20,13
+           C190,2 350,27 550,21
+           C770,15 960,5 1220,29"
+        fill="none"
+        stroke="#ffe8df"
+        stroke-width=".7"
+        opacity=".20"/>
+
+  <!-- Fine irregular ruby glitter across the full width -->
+  <g fill="#e98b98">
+    <circle cx="35" cy="23" r=".8" opacity=".65"/>
+    <circle cx="78" cy="57" r=".6" opacity=".8"/>
+    <circle cx="126" cy="37" r="1" opacity=".65"/>
+    <circle cx="174" cy="13" r=".7" opacity=".75"/>
+    <circle cx="218" cy="63" r=".8" opacity=".65"/>
+    <circle cx="263" cy="31" r=".6" opacity=".8"/>
+    <circle cx="307" cy="52" r=".9" opacity=".65"/>
+    <circle cx="352" cy="19" r=".7" opacity=".8"/>
+    <circle cx="397" cy="68" r=".6" opacity=".7"/>
+    <circle cx="442" cy="39" r=".9" opacity=".65"/>
+    <circle cx="486" cy="12" r=".7" opacity=".75"/>
+    <circle cx="531" cy="58" r=".8" opacity=".7"/>
+    <circle cx="575" cy="31" r=".6" opacity=".8"/>
+    <circle cx="619" cy="65" r=".9" opacity=".65"/>
+    <circle cx="664" cy="17" r=".7" opacity=".8"/>
+    <circle cx="708" cy="44" r=".8" opacity=".7"/>
+    <circle cx="753" cy="9" r=".6" opacity=".8"/>
+    <circle cx="797" cy="62" r=".9" opacity=".65"/>
+    <circle cx="842" cy="29" r=".7" opacity=".75"/>
+    <circle cx="886" cy="55" r=".8" opacity=".7"/>
+    <circle cx="931" cy="14" r=".6" opacity=".8"/>
+    <circle cx="975" cy="42" r=".9" opacity=".65"/>
+    <circle cx="1020" cy="66" r=".7" opacity=".75"/>
+    <circle cx="1064" cy="25" r=".8" opacity=".7"/>
+    <circle cx="1108" cy="51" r=".6" opacity=".8"/>
+    <circle cx="1153" cy="12" r=".9" opacity=".65"/>
+    <circle cx="1185" cy="61" r=".7" opacity=".75"/>
+  </g>
+
+  <!-- Scattered warm champagne micro-highlights -->
+  <g fill="#ffe5d2">
+    <circle cx="18" cy="48" r=".55" opacity=".7"/>
+    <circle cx="102" cy="15" r=".55" opacity=".65"/>
+    <circle cx="151" cy="66" r=".65" opacity=".7"/>
+    <circle cx="242" cy="19" r=".5" opacity=".8"/>
+    <circle cx="286" cy="70" r=".55" opacity=".65"/>
+    <circle cx="375" cy="43" r=".55" opacity=".75"/>
+    <circle cx="421" cy="8" r=".5" opacity=".7"/>
+    <circle cx="509" cy="72" r=".6" opacity=".7"/>
+    <circle cx="553" cy="13" r=".55" opacity=".65"/>
+    <circle cx="641" cy="46" r=".55" opacity=".8"/>
+    <circle cx="686" cy="70" r=".5" opacity=".7"/>
+    <circle cx="775" cy="22" r=".6" opacity=".7"/>
+    <circle cx="819" cy="48" r=".5" opacity=".75"/>
+    <circle cx="908" cy="70" r=".55" opacity=".7"/>
+    <circle cx="953" cy="31" r=".5" opacity=".8"/>
+    <circle cx="1042" cy="8" r=".6" opacity=".7"/>
+    <circle cx="1086" cy="72" r=".55" opacity=".7"/>
+    <circle cx="1170" cy="38" r=".5" opacity=".75"/>
+  </g>
+
+  <!-- Occasional brighter glints -->
+  <g filter="url(#glow)" fill="#ffe9dc" opacity=".65">
+    <circle cx="126" cy="37" r="2"/>
+    <circle cx="352" cy="19" r="2"/>
+    <circle cx="575" cy="31" r="2"/>
+    <circle cx="797" cy="62" r="2"/>
+    <circle cx="975" cy="42" r="2"/>
+    <circle cx="1153" cy="12" r="2"/>
+  </g>
+
+  <use href="#glint" transform="translate(126 37) scale(.65)" opacity=".9"/>
+  <use href="#glint" transform="translate(352 19) scale(.55)" opacity=".8"/>
+  <use href="#glint" transform="translate(575 31) scale(.7)" opacity=".85"/>
+  <use href="#glint" transform="translate(797 62) scale(.55)" opacity=".8"/>
+  <use href="#glint" transform="translate(975 42) scale(.65)" opacity=".9"/>
+  <use href="#glint" transform="translate(1153 12) scale(.7)" opacity=".85"/>
+
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="240" viewBox="0 0 1200 240">
+
+  <defs>
+    <linearGradient id="lacquer" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#26040c"/>
+      <stop offset=".42" stop-color="#190209"/>
+      <stop offset="1" stop-color="#100107"/>
+    </linearGradient>
+
+    <radialGradient id="rubyGlow">
+      <stop offset="0" stop-color="#8e142c" stop-opacity=".35"/>
+      <stop offset=".55" stop-color="#590b20" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#21040c" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="micrograin">
+      <feTurbulence type="fractalNoise"
+        baseFrequency=".82"
+        numOctaves="3"
+        seed="17"
+        stitchTiles="stitch"/>
+      <feColorMatrix values="
+        .45 0 0 0 .10
+        0 .12 0 0 0
+        0 0 .15 0 0
+        0 0 0 .22 0"/>
+    </filter>
+
+    <filter id="softGlow" x="-100%" y="-100%"
+            width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+  </defs>
+
+  <!-- Deep black-cherry lacquer -->
+  <rect width="1200" height="240" fill="url(#lacquer)"/>
+
+  <!-- Subtle reflected ruby light -->
+  <ellipse cx="780" cy="30" rx="540" ry="125"
+           fill="url(#rubyGlow)"/>
+  <ellipse cx="1100" cy="210" rx="360" ry="105"
+           fill="url(#rubyGlow)" opacity=".7"/>
+
+  <!-- Fine, irregular surface grain -->
+  <rect width="1200" height="240"
+        filter="url(#micrograin)" opacity=".42"/>
+
+  <!-- Soft reflected light clusters -->
+  <g fill="#a51c39" filter="url(#softGlow)" opacity=".24">
+    <circle cx="720" cy="42" r="13"/>
+    <circle cx="915" cy="105" r="10"/>
+    <circle cx="1080" cy="35" r="15"/>
+    <circle cx="565" cy="175" r="9"/>
+    <circle cx="1170" cy="160" r="12"/>
+  </g>
+
+  <!-- Fine irregular ornament reflections -->
+  <g fill="#d65b68">
+    <circle cx="536" cy="22" r=".65" opacity=".65"/>
+    <circle cx="581" cy="77" r=".8" opacity=".48"/>
+    <circle cx="623" cy="42" r=".55" opacity=".75"/>
+    <circle cx="667" cy="129" r=".75" opacity=".55"/>
+    <circle cx="703" cy="17" r=".6" opacity=".6"/>
+    <circle cx="742" cy="93" r=".9" opacity=".7"/>
+    <circle cx="774" cy="55" r=".55" opacity=".5"/>
+    <circle cx="817" cy="153" r=".8" opacity=".65"/>
+    <circle cx="850" cy="32" r=".7" opacity=".55"/>
+    <circle cx="888" cy="115" r=".6" opacity=".7"/>
+    <circle cx="923" cy="64" r=".9" opacity=".6"/>
+    <circle cx="961" cy="183" r=".65" opacity=".65"/>
+    <circle cx="995" cy="23" r=".8" opacity=".7"/>
+    <circle cx="1032" cy="91" r=".6" opacity=".5"/>
+    <circle cx="1067" cy="145" r=".85" opacity=".65"/>
+    <circle cx="1103" cy="55" r=".7" opacity=".6"/>
+    <circle cx="1141" cy="108" r=".9" opacity=".55"/>
+    <circle cx="1180" cy="26" r=".6" opacity=".7"/>
+  </g>
+
+  <g fill="#f1b4a0">
+    <circle cx="602" cy="153" r=".55" opacity=".55"/>
+    <circle cx="687" cy="71" r=".45" opacity=".7"/>
+    <circle cx="755" cy="185" r=".6" opacity=".55"/>
+    <circle cx="835" cy="83" r=".5" opacity=".7"/>
+    <circle cx="906" cy="22" r=".55" opacity=".65"/>
+    <circle cx="978" cy="119" r=".5" opacity=".7"/>
+    <circle cx="1047" cy="196" r=".55" opacity=".6"/>
+    <circle cx="1120" cy="82" r=".5" opacity=".7"/>
+  </g>
+
+  <!-- Occasional tiny reflected glints, not geometric motifs -->
+  <g fill="#f3c5a6">
+    <circle cx="732" cy="94" r="1.1" opacity=".65"/>
+    <circle cx="940" cy="47" r="1.2" opacity=".58"/>
+    <circle cx="1087" cy="126" r="1.1" opacity=".62"/>
+    <circle cx="1160" cy="190" r=".9" opacity=".55"/>
+  </g>
+</svg>

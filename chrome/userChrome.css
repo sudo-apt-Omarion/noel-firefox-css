@@ -1,0 +1,16 @@
+:root { color-scheme: dark !important; --noel-gold: #d4a454; --noel-ivory: #f3efe9; }
+#navigator-toolbox {
+  background-color: #0b0204 !important;
+  background-image: url("assets/missiletoe.png"), url("assets/toolbar-bg.png") !important;
+  background-repeat: no-repeat, no-repeat !important;
+  background-position: left top, left top !important;
+  background-size: auto 115%, 100% 100% !important;
+  border-bottom: 1px solid rgba(212, 164, 84, 0.25) !important;
+  box-shadow: none !important;
+}
+#TabsToolbar, #nav-bar, #PersonalToolbar { background: transparent !important; border: 0 !important; box-shadow: none !important; }
+#TabsToolbar .toolbar-items { padding-left: 84px !important; }
+.tabbrowser-tab .tab-background { background: rgba(16, 17, 20, 0.45) !important; border: 1px solid rgba(212, 164, 84, 0.28) !important; border-radius: 8px !important; }
+.tabbrowser-tab[selected] .tab-background { background: rgba(16, 17, 20, 0.72) !important; border: 1px solid rgba(212, 164, 84, 0.68) !important; border-radius: 8px !important; }
+.tabbrowser-tab .tab-label, #navigator-toolbox toolbarbutton, #PersonalToolbar .toolbarbutton-text, #urlbar-input, #urlbar-input::placeholder { color: var(--noel-ivory) !important; -webkit-text-fill-color: var(--noel-ivory) !important; }
+#urlbar > .urlbar-background, #urlbar[focused] > .urlbar-background, #urlbar[open] > .urlbar-background { background: rgba(15, 16, 19, 0.62) !important; background-image: none !important; border: 1px solid rgba(212, 164, 84, 0.58) !important; border-radius: 999px !important; box-shadow: none !important; }

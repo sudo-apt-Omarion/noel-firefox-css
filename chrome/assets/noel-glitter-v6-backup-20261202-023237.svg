@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="80" viewBox="0 0 1200 80">
+
+  <defs>
+    <linearGradient id="lacquer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#26040c"/>
+      <stop offset=".48" stop-color="#190209"/>
+      <stop offset="1" stop-color="#100107"/>
+    </linearGradient>
+
+    <radialGradient id="rubyBloom">
+      <stop offset="0" stop-color="#a51c39" stop-opacity=".42"/>
+      <stop offset=".48" stop-color="#701329" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#26040c" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="polish" x1="0" y1="0" x2=".15" y2="1">
+      <stop offset="0" stop-color="#fff0e8" stop-opacity="0"/>
+      <stop offset=".30" stop-color="#f5b9b4" stop-opacity=".09"/>
+      <stop offset=".48" stop-color="#fff4ec" stop-opacity=".30"/>
+      <stop offset=".57" stop-color="#e99aa2" stop-opacity=".16"/>
+      <stop offset=".78" stop-color="#8d1d37" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#fff0e8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="edgeLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff0e8" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#ffd9ce" stop-opacity=".10"/>
+      <stop offset=".62" stop-color="#fff7ef" stop-opacity=".72"/>
+      <stop offset=".82" stop-color="#f1aeb0" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#fff0e8" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="softBlur" x="-30%" y="-150%" width="160%" height="400%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+
+    <filter id="glow" x="-300%" y="-300%" width="700%" height="700%">
+      <feGaussianBlur stdDeviation="1.8"/>
+    </filter>
+
+    <g id="glint">
+      <path d="M0,-3.8 C.5,-1 .9,-.5 3.8,0
+               C.9,.5 .5,1 0,3.8
+               C-.5,1 -.9,.5 -3.8,0
+               C-.9,-.5 -.5,-1 0,-3.8Z"
+            fill="#ffe9dc"/>
+      <circle r=".8" fill="#fffdf8"/>
+    </g>
+  </defs>
+
+  <!-- Deep black-cherry lacquer -->
+  <rect width="1200" height="80" fill="url(#lacquer)"/>
+
+  <!-- Soft ruby depth -->
+  <ellipse cx="840" cy="30" rx="390" ry="85"
+           fill="url(#rubyBloom)"/>
+  <ellipse cx="1110" cy="75" rx="260" ry="65"
+           fill="url(#rubyBloom)" opacity=".65"/>
+
+  <!-- Broad curved polished reflection -->
+  <path d="M340,-35
+           C510,-10 620,5 790,4
+           C950,3 1080,23 1240,65
+           L1240,91
+           C1040,48 930,31 790,30
+           C610,29 470,8 340,-5Z"
+        fill="url(#polish)"
+        filter="url(#softBlur)"/>
+
+  <!-- Fine bright edge within the reflection -->
+  <path d="M520,1
+           C690,17 820,10 965,28
+           C1070,41 1140,57 1200,72"
+        fill="none"
+        stroke="url(#edgeLight)"
+        stroke-width="3.5"
+        stroke-linecap="round"
+        filter="url(#softBlur)"
+        opacity=".95"/>
+
+  <path d="M580,5
+           C740,20 870,17 1000,35
+           C1080,46 1145,60 1190,70"
+        fill="none"
+        stroke="#ffe8df"
+        stroke-width=".8"
+        stroke-linecap="round"
+        opacity=".35"/>
+
+  <!-- A few irregular clusters of ornament-like glitter -->
+  <g fill="#f4a0a6">
+    <circle cx="648" cy="22" r="1.1" opacity=".85"/>
+    <circle cx="656" cy="26" r=".65" opacity=".65"/>
+    <circle cx="662" cy="19" r=".8" opacity=".72"/>
+    <circle cx="671" cy="30" r=".55" opacity=".8"/>
+    <circle cx="680" cy="24" r=".7" opacity=".65"/>
+
+    <circle cx="850" cy="51" r=".9" opacity=".8"/>
+    <circle cx="859" cy="46" r=".6" opacity=".75"/>
+    <circle cx="867" cy="55" r=".75" opacity=".8"/>
+    <circle cx="875" cy="49" r=".5" opacity=".7"/>
+
+    <circle cx="1040" cy="17" r=".8" opacity=".8"/>
+    <circle cx="1048" cy="23" r=".55" opacity=".7"/>
+    <circle cx="1057" cy="15" r=".9" opacity=".8"/>
+    <circle cx="1065" cy="26" r=".65" opacity=".75"/>
+  </g>
+
+  <!-- Small individual specular glints -->
+  <g filter="url(#glow)" fill="#ffe8dc" opacity=".65">
+    <circle cx="690" cy="18" r="2.5"/>
+    <circle cx="914" cy="39" r="2"/>
+    <circle cx="1090" cy="20" r="2.8"/>
+    <circle cx="1160" cy="59" r="1.8"/>
+  </g>
+
+  <use href="#glint" transform="translate(690 18) scale(.9)"/>
+  <use href="#glint" transform="translate(914 39) scale(.65)" opacity=".8"/>
+  <use href="#glint" transform="translate(1090 20) scale(1.05)"/>
+  <use href="#glint" transform="translate(1160 59) scale(.55)" opacity=".8"/>
+
+  <!-- Scattered fine highlights, not a repeating pattern -->
+  <g fill="#fff0e5">
+    <circle cx="615" cy="49" r=".65" opacity=".8"/>
+    <circle cx="725" cy="58" r=".8" opacity=".7"/>
+    <circle cx="790" cy="17" r=".6" opacity=".75"/>
+    <circle cx="960" cy="14" r=".75" opacity=".7"/>
+    <circle cx="1005" cy="61" r=".6" opacity=".8"/>
+    <circle cx="1125" cy="39" r=".7" opacity=".75"/>
+    <circle cx="1185" cy="12" r=".6" opacity=".65"/>
+  </g>
+</svg>

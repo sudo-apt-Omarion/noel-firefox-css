@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="110" viewBox="0 0 180 110">
+  <defs>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#55734b"/>
+      <stop offset=".48" stop-color="#24452e"/>
+      <stop offset="1" stop-color="#10251b"/>
+    </linearGradient>
+    <linearGradient id="leafLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#78905a"/>
+      <stop offset="1" stop-color="#23412a"/>
+    </linearGradient>
+    <radialGradient id="red" cx=".3" cy=".22" r=".8">
+      <stop offset="0" stop-color="#ff7770"/>
+      <stop offset=".35" stop-color="#d51c28"/>
+      <stop offset="1" stop-color="#720813"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5d99a"/>
+      <stop offset="1" stop-color="#9d7137"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fine branching stems -->
+  <g fill="none" stroke="url(#gold)" stroke-width="1.7" stroke-linecap="round">
+    <path d="M15 88 Q57 60 93 27"/>
+    <path d="M37 76 Q75 77 119 91"/>
+    <path d="M52 59 Q72 35 105 14"/>
+    <path d="M68 49 Q111 48 151 65"/>
+  </g>
+
+  <!-- Evergreen leaves -->
+  <g stroke="#81936a" stroke-opacity=".45" stroke-width="1">
+    <path d="M52 62 Q20 62 4 29 Q35 24 58 51 Q63 57 52 62Z" fill="url(#leaf)"/>
+    <path d="M66 48 Q40 26 51 3 Q81 13 79 43 Q75 51 66 48Z" fill="url(#leafLight)"/>
+    <path d="M83 37 Q91 7 123 4 Q122 34 92 45 Q85 45 83 37Z" fill="url(#leaf)"/>
+    <path d="M94 57 Q117 27 151 35 Q140 66 105 67 Q97 65 94 57Z" fill="url(#leafLight)"/>
+    <path d="M66 76 Q42 65 35 91 Q61 105 79 83 Q80 78 66 76Z" fill="url(#leaf)"/>
+    <path d="M104 77 Q129 65 153 85 Q130 105 105 87 Q101 82 104 77Z" fill="url(#leaf)"/>
+  </g>
+
+  <!-- Leaf veins -->
+  <g fill="none" stroke="#b2bd8b" stroke-opacity=".55" stroke-width="1">
+    <path d="M8 31 Q31 42 56 58"/>
+    <path d="M53 6 Q64 26 71 45"/>
+    <path d="M120 7 Q103 24 88 41"/>
+    <path d="M148 38 Q123 48 99 60"/>
+    <path d="M39 92 Q57 83 72 79"/>
+    <path d="M149 87 Q126 83 107 81"/>
+  </g>
+
+  <!-- Rich red berry / flower-like clusters -->
+  <g fill="url(#red)" stroke="#7b111a" stroke-width=".8">
+    <circle cx="18" cy="17" r="10"/>
+    <circle cx="34" cy="12" r="9"/>
+    <circle cx="43" cy="27" r="10"/>
+    <circle cx="25" cy="34" r="8"/>
+    <circle cx="72" cy="17" r="8"/>
+    <circle cx="86" cy="12" r="8"/>
+    <circle cx="91" cy="27" r="8"/>
+    <circle cx="77" cy="32" r="7"/>
+    <circle cx="119" cy="55" r="8"/>
+    <circle cx="133" cy="51" r="8"/>
+    <circle cx="137" cy="65" r="8"/>
+  </g>
+
+  <!-- Gloss highlights -->
+  <g fill="#fff0dc" opacity=".75">
+    <ellipse cx="15" cy="13" rx="3.2" ry="2.1"/>
+    <ellipse cx="31" cy="9" rx="2.8" ry="1.8"/>
+    <ellipse cx="40" cy="23" rx="3" ry="2"/>
+    <ellipse cx="69" cy="14" rx="2.4" ry="1.6"/>
+    <ellipse cx="83" cy="9" rx="2.4" ry="1.5"/>
+    <ellipse cx="116" cy="52" rx="2.4" ry="1.6"/>
+    <ellipse cx="130" cy="48" rx="2.4" ry="1.6"/>
+  </g>
+
+  <!-- Tiny champagne-gold accents -->
+  <g fill="url(#gold)">
+    <circle cx="58" cy="23" r="2"/>
+    <circle cx="101" cy="18" r="1.8"/>
+    <circle cx="108" cy="69" r="1.6"/>
+    <path d="M57 13 l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5Z"/>
+  </g>
+</svg>

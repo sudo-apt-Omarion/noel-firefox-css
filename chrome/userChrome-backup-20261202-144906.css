@@ -1,0 +1,146 @@
+/* ==========================================================
+   NOËL — THE CHRISTMAS EDITION
+   Version 3: Black Cherry Ornament
+   ========================================================== */
+
+:root {
+  color-scheme: dark !important;
+
+  --noel-maroon: #26040c;
+  --noel-wine: #190209;
+  --noel-deep: #100107;
+  --noel-gold: #c6a66a;
+  --noel-ivory: #f0e6d4;
+}
+
+/* One continuous ornament surface */
+#navigator-toolbox {
+  background-color: var(--noel-deep) !important;
+  background-image: url("assets/noel-glitter.svg") !important;
+  background-repeat: no-repeat !important;
+  background-position: center center !important;
+  background-size: 100% 100% !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Toolbar rows reveal the shared surface */
+#TabsToolbar,
+#nav-bar,
+#PersonalToolbar {
+  background: transparent !important;
+  border: 0 !important;
+  xbox-shadow: none !important;
+}
+
+/* Dark, elegant tabs */
+.tabbrowser-tab:not([selected]) .tab-background {
+  background: rgba(20, 2, 8, .96) !important;
+  border: 1px solid rgba(198, 166, 106, .20) !important;
+  border-radius: 7px 7px 0 0 !important;
+}
+
+.tabbrowser-tab[selected] .tab-background {
+  background: rgba(48, 5, 17, .98) !important;
+  border: 1px solid rgba(198, 166, 106, .68) !important;
+  border-bottom-color: transparent !important;
+  border-radius: 8px 8px 0 0 !important;
+}
+
+/* Tab labels */
+.tabbrowser-tab .tab-label {
+  color: var(--noel-ivory) !important;
+}
+
+/* ==========================================================
+   NOËL — Firefox URL Bar
+   ========================================================== */
+
+#urlbar > .urlbar-background {
+  background: #170208 !important;
+  background-image: none !important;
+  border: 1px solid rgba(198, 166, 106, .42) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+#urlbar[focused] > .urlbar-background,
+#urlbar[open] > .urlbar-background {
+  background: #170208 !important;
+  background-image: none !important;
+  border: 1px solid #c6a66a !important;
+  box-shadow: none !important;
+}
+
+#urlbar-input,
+#urlbar-input::placeholder {
+  color: #f0e6d4 !important;
+  -webkit-text-fill-color: #f0e6d4 !important;
+}
+
+#searchbar {
+  background: #170208 !important;
+  border: 1px solid rgba(198, 166, 106, .42) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+#searchbar .searchbar-textbox {
+  color: #f0e6d4 !important;
+}
+
+/* Browser buttons */
+#navigator-toolbox toolbarbutton {
+  color: var(--noel-ivory) !important;
+}
+
+#navigator-toolbox toolbarbutton:hover {
+  background: rgba(198, 166, 106, .13) !important;
+  border-radius: 6px !important;
+}
+
+/* Bookmarks toolbar */
+#PersonalToolbar .toolbarbutton-text {
+  color: var(--noel-ivory) !important;
+}
+
+/* Subtle gold separators only where needed */
+#navigator-toolbox toolbarseparator {
+  border-color: rgba(198, 166, 106, .18) !important;
+}
+
+/* ==========================================================
+   NOËL — Persistent Black-Cherry Address/Search Field
+   Keep Firefox's focused field from reverting to grey/blue.
+   ========================================================== */
+
+#navigator-toolbox {
+  --toolbar-field-background-color: #170208 !important;
+  --toolbar-field-focus-background-color: #170208 !important;
+  --toolbar-field-color: #f0e6d4 !important;
+  --toolbar-field-focus-color: #f0e6d4 !important;
+  --toolbar-field-border-color: rgba(198, 166, 106, .42) !important;
+  --toolbar-field-focus-border-color: #c6a66a !important;
+}
+
+#urlbar,
+#urlbar[focused="true"],
+#urlbar[open="true"],
+#searchbar {
+  color: #f0e6d4 !important;
+}
+
+#urlbar[focused="true"] > #urlbar-background,
+#urlbar[open="true"] > #urlbar-background {
+  background-color: #170208 !important;
+  background-image: none !important;
+  border: 1px solid #c6a66a !important;
+  box-shadow: none !important;
+}
+
+#urlbar-input,
+#urlbar-input::placeholder,
+#searchbar .searchbar-textbox {
+  color: #f0e6d4 !important;
+  -webkit-text-fill-color: #f0e6d4 !important;
+}
